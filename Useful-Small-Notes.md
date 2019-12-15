@@ -1,0 +1,9 @@
+**The following style and formats for updating the useful notes in order to document the learnings and matters needs extra attentions.**
+
+Contain the following emoji to in the title line for each note when editing this page.
+
+ 1. :arrow_right: : new notes
+
+ 1. :heavy_exclamation_mark: : alert of problem needs to be solved
+
+------------------------------------------------------------------------------------------------------------------
