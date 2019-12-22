@@ -15,3 +15,7 @@ Contain the following emoji to in the title line for each note when editing this
 :arrow_right: [Some git tips](https://www.freecodecamp.org/forum/t/push-a-new-local-branch-to-a-remote-git-repository-and-track-it-too/13222) 
 
 ---
+
+:arrow_right: [Simple Icons](https://simpleicons.org/) 
+
+---
