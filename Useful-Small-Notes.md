@@ -9,3 +9,5 @@ Contain the following emoji to in the title line for each note when editing this
 ------------------------------------------------------------------------------------------------------------------
 
 :arrow_right: [MongoDB ATLAS Free tier M0 Limitations](https://docs.atlas.mongodb.com/reference/free-shared-limitations/) 
+
+---
